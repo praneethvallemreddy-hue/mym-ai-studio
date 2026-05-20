@@ -1,0 +1,6 @@
+{
+  "name": "Mirchi Yard",
+  "description": "Mirchi Yard is a sales and purchase tracking application with detailed analytics and reports, multi-user organization management, and bilingual English and Telugu support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
